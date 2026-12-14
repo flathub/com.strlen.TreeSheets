@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/aardappel/treesheets
-        commit: 4f37ce078dfdf71bae05e5cf723717521cb86299
-        tag: v2.24.16
+        commit: 1a878512522b56a1c3638f18e74d9928be888c9d
+        tag: v2.25.0
         x-checker-data:
           type: json
           url: https://api.github.com/repos/aardappel/treesheets/releases/latest
@@ -45,8 +45,8 @@ modules:
           timestamp-query: .published_at
       - type: archive
         url: 
-          https://github.com/wxWidgets/wxWidgets/releases/download/v3.3.4/wxWidgets-3.3.4.tar.bz2
-        sha256: 815c16cafa4fcbfcf25c5c0a3418309c62257b8a3b6f91d85a1367a134f98c98
+          https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxWidgets-3.4.0.tar.bz2
+        sha256: e23668b201f7be4379db70006e307414657a1739300c3720f5915947533031f9
         dest: thirdparty/wxWidgets
         x-checker-data:
           type: html
@@ -65,8 +65,8 @@ modules:
           version-pattern: lobster/archive/refs/tags/v([\d.]+)\.tar\.gz
           url-template: https://github.com/aardappel/lobster/archive/refs/tags/v$version.tar.gz
       - type: archive
-        url: https://github.com/utelle/wxpdfdoc/archive/refs/tags/v1.4.0.tar.gz
-        sha256: f651471dfe24b49947434e5930ee550ba40c496c194a64050892ee1799357c97
+        url: https://github.com/utelle/wxpdfdoc/archive/refs/tags/v1.5.0.tar.gz
+        sha256: ca91f2225d6a444aa37dbf46b40ddb6da58ed9eca5d822fda5f195fdcbde7dca
         dest: thirdparty/wxpdfdoc
         x-checker-data:
           type: html

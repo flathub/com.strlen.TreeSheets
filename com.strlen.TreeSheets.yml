@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/aardappel/treesheets
-        commit: 22ff76f0df3227c91bf2afa5ca496a87b89256ac
-        tag: v2.26.4
+        commit: c4e21ab0a8f7fb752cc223f9ac5b1fb9f7fedb20
+        tag: v2.27.0
         x-checker-data:
           type: json
           url: https://api.github.com/repos/aardappel/treesheets/releases/latest

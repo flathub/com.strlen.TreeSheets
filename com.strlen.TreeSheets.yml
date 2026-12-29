@@ -65,8 +65,8 @@ modules:
           version-pattern: lobster/archive/refs/tags/v([\d.]+)\.tar\.gz
           url-template: https://github.com/aardappel/lobster/archive/refs/tags/v$version.tar.gz
       - type: archive
-        url: https://github.com/utelle/wxpdfdoc/archive/refs/tags/v1.5.0.tar.gz
-        sha256: ca91f2225d6a444aa37dbf46b40ddb6da58ed9eca5d822fda5f195fdcbde7dca
+        url: https://github.com/utelle/wxpdfdoc/archive/refs/tags/v1.5.1.tar.gz
+        sha256: 8d9e80ce548907c87b671c6de85f19c881efa52aa1d912c2fa6530e13e670c0d
         dest: thirdparty/wxpdfdoc
         x-checker-data:
           type: html
